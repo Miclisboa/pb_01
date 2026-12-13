@@ -1,0 +1,151 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "2fd7bee608938cb95660",
+  "position": {
+    "x": 9.6055210305030236,
+    "y": 54.888691602874424,
+    "z": 0,
+    "height": 377.35975476976165,
+    "width": 472.04274778472006,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "pieChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PS4_GamesSales"
+                        }
+                      },
+                      "Property": "Europe"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(PS4_GamesSales.Europe)",
+              "nativeQueryRef": "Soma de Europe"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PS4_GamesSales"
+                        }
+                      },
+                      "Property": "Japan"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(PS4_GamesSales.Japan)",
+              "nativeQueryRef": "Soma de Japan"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PS4_GamesSales"
+                        }
+                      },
+                      "Property": "Rest of World"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(PS4_GamesSales.Rest of World)",
+              "nativeQueryRef": "Soma de Rest of World"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PS4_GamesSales"
+                        }
+                      },
+                      "Property": "North America"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(PS4_GamesSales.North America)",
+              "nativeQueryRef": "Soma de North America"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "PS4_GamesSales"
+                      }
+                    },
+                    "Property": "Europe"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "legend": [
+        {
+          "properties": {
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

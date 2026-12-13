@@ -1,0 +1,84 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "6510e73905ca5ccd85b7",
+  "position": {
+    "x": 572.21460995996586,
+    "y": 378.73197205983354,
+    "z": 3000,
+    "height": 327.95993232717467,
+    "width": 408.92075244141444,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PS4_GamesSales"
+                    }
+                  },
+                  "Property": "Publisher"
+                }
+              },
+              "queryRef": "PS4_GamesSales.Publisher",
+              "nativeQueryRef": "Publisher",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PS4_GamesSales"
+                        }
+                      },
+                      "Property": "Global"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(PS4_GamesSales.Global)",
+              "nativeQueryRef": "Soma de Global"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "PS4_GamesSales"
+                      }
+                    },
+                    "Property": "Global"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

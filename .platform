@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "games"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d725b98c-bc4a-452b-b0bb-50ef6eddedf9"
+  }
+}
